@@ -24,7 +24,7 @@ NewRelic PHP agent integration for Nette Framework.
 
 | State  | Version | Branch   | Nette | PHP     |
 |--------|--------:|----------|-------|---------|
-| dev    |  `^9.0` | `master` | 3.2   | `>=8.2` |
+| dev    |  `^9.0` | `master` | 3.2   | `>=8.3` |
 | stable |  `^8.0` | `master` | 3.2   | `>=8.2` |
 
 ## Contents

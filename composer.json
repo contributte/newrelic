@@ -26,9 +26,10 @@
     "issues": "https://github.com/contributte/newrelic/issues"
   },
   "require": {
-    "php": ">=8.2",
+    "php": ">=8.3",
     "nette/di": "^3.2.0",
     "nette/application": "^3.2.0",
+    "nette/http": "^3.4.3",
     "tracy/tracy": "^2.10.0"
   },
   "require-dev": {
